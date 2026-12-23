@@ -19,13 +19,13 @@ n= 60
 total = cover_price * (1 - discount) * n + shipping + (n-1)*shipping_cost
 
 
-timeInMinutesRunning = 8.25*2 + 3*(7 + 12/60)
-StartingMinutes = 6 * 60 + 52
-TotalMinutes = StartingMinutes + timeInMinutesRunning
-TotalTime = TotalMinutes / 60
-println(TotalTime)
-ClockMinutes = TotalTime - floor(TotalTime)
-ClockMinutesTime = ClockMinutes * 60
+#timeInMinutesRunning = 8.25*2 + 3*(7 + 12/60)
+#StartingMinutes = 6 * 60 + 52
+#TotalMinutes = StartingMinutes + timeInMinutesRunning
+#TotalTime = TotalMinutes / 60
+#println(TotalTime)
+#ClockMinutes = TotalTime - floor(TotalTime)
+#ClockMinutesTime = ClockMinutes * 60
 
 
 # e.g. 8 min 15 s per mile → seconds
@@ -73,6 +73,7 @@ function printgrid()
     function printbars()
     dofour(println, "|      |      |      |      |")
     end
+
     printbars()
     printline()
     printbars()
